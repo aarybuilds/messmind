@@ -18,7 +18,7 @@
 | Pruthviraj Mane | LCI2025038 |
 | Ranveer Hajari | LCI2025043 |
 
-> The formatted submission copy is [`Group_24/SRS/MessMind_SRS_Group24.pdf`](../Group_24/SRS/MessMind_SRS_Group24.pdf).
+> The formatted submission copy is [`AIB_Team_24/SRS/MessMind_SRS.pdf`](../AIB_Team_24/SRS/MessMind_SRS.pdf).
 
 ---
 
@@ -81,7 +81,7 @@ The exclusions are intentional. Each is a separate problem, and including any of
 
 - **IEEE Std 830-1998** — IEEE Recommended Practice for Software Requirements Specifications. The structure of this document follows this standard.
 - **Course handout and presentation guidelines**, Software Engineering, IIIT Lucknow. Source of the single-problem constraint CON-1.
-- **Project repository** — source code, this document and the presentation deck, submitted as the Group 24 folder.
+- **Project repository** — source code, this document and the presentation deck, submitted together in the `AIB_Team_24` folder.
 - **Deployed system** — https://se-messmind.vercel.app. The web client is hosted on Vercel, the REST API on Render and the database on Neon, all on free tiers.
 
 ---

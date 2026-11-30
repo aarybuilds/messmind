@@ -91,8 +91,8 @@ No machine-learning library is used. The regression is about 40 lines of plain J
 
 ## Documents
 
-- [Software Requirements Specification](docs/SRS.md) (IEEE 830) · [PDF](Group_24/SRS/MessMind_SRS_Group24.pdf)
-- [Presentation deck](Group_24/PPT/MessMind_PPT_Group24.pdf)
+- [Software Requirements Specification](docs/SRS.md) (IEEE 830) · [PDF](AIB_Team_24/SRS/MessMind_SRS.pdf)
+- [Presentation deck](AIB_Team_24/PPT/MessMind_PPT.pdf)
 - [Diagrams](docs/diagrams/) — context, DFD level 0 and 1, use case, class, ER, sequence, activity, state
 
 ## Repository layout
@@ -115,7 +115,7 @@ messmind/
 │   └── components/
 ├── database/schema.sql
 ├── render.yaml         # API deployment blueprint
-└── Group_24/           # submission copy for the Drive link
+└── AIB_Team_24/        # submission copy for the Drive link
 ```
 
 ## Running locally

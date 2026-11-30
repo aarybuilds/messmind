@@ -12,4 +12,4 @@ venv/
 !.env.example
 
 # built for the Drive submission, not tracked (the repo itself is the source)
-Group_24/*.zip
+AIB_Team_24/SourceCode/
