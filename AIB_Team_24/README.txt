@@ -26,19 +26,19 @@ LINKS
     Admin        admin@iiitl.ac.in
 
 CONTENTS OF THIS FOLDER
-  PPT/MessMind_PPT_Group24.pdf          Presentation deck, 5 slides
-  SRS/MessMind_SRS_Group24.pdf          Software Requirements Specification
-                                        (IEEE 830), 25 pages
-  MessMind_SourceCode_Group24.zip       Full source code
+  PPT/MessMind_PPT.pdf          Presentation deck, 5 slides
+  SRS/MessMind_SRS.pdf          Software Requirements Specification
+                                (IEEE 830), 25 pages
+  SourceCode/                   Full source code (browsable folder, not a zip)
 
 SOURCE CODE
-  The zip contains the complete project: a Node.js and Express REST API with
-  the forecasting engine, a React web client, the PostgreSQL schema, seed and
-  demo scripts, 107 automated tests, the SRS in Markdown, and all analysis
-  diagrams.
+  SourceCode/ contains the complete project: a Node.js and Express REST API
+  with the forecasting engine, a React web client, the PostgreSQL schema,
+  seed and demo scripts, 107 automated tests, the SRS in Markdown, and all
+  analysis diagrams.
 
   No credentials are included. backend/.env.example is a template with
   placeholder values; real secrets are kept outside the repository.
 
   To run it locally you need Node.js 20 or newer and PostgreSQL 14 or newer.
-  Full instructions are in README.md inside the zip.
+  Full instructions are in SourceCode/README.md.
